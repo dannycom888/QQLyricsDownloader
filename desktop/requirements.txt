@@ -1,0 +1,9 @@
+# Runtime deps for the desktop build. The GUI and core are stdlib-only;
+# these two are bundled into the Windows exe by PyInstaller:
+# - httpx[http2]: QQ musicu transport (HTTP/2 like LDDC; stdlib urllib is
+#   kept as fallback but proved unreliable through proxied networks).
+# - mutagen: MP3 duration (stdlib frame-walk + ffprobe remain as fallbacks).
+httpx[http2]>=0.27
+mutagen>=1.47
+# Build-only:
+pyinstaller>=6.0

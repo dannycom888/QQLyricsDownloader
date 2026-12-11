@@ -1,0 +1,52 @@
+[
+  {
+    "stem": "任贤齐 - 心太软",
+    "mp3_duration_sec": 346.99,
+    "status": "逐字成功",
+    "category": "逐字成功",
+    "chosen": "任贤齐 - 心太软《心太软》 350s（差 3.01s）",
+    "detail": "末字 335.67s / MP3 346.99s",
+    "written": true,
+    "output_file": "/tmp/qq_e2e_final/任贤齐 - 心太软.lrc"
+  },
+  {
+    "stem": "刘德华 - 忘情水",
+    "mp3_duration_sec": 264.33,
+    "status": "逐字成功",
+    "category": "逐字成功",
+    "chosen": "刘德华 - 忘情水《忘情水》 266s（差 1.67s）",
+    "detail": "末字 242.17s / MP3 264.33s",
+    "written": true,
+    "output_file": "/tmp/qq_e2e_final/刘德华 - 忘情水.lrc"
+  },
+  {
+    "stem": "周杰伦 - 告白气球",
+    "mp3_duration_sec": 215.15,
+    "status": "逐字成功",
+    "category": "逐字成功",
+    "chosen": "周杰伦 - 告白气球《周杰伦的床边故事》 215s（差 0.15s）",
+    "detail": "末字 205.90s / MP3 215.15s",
+    "written": true,
+    "output_file": "/tmp/qq_e2e_final/周杰伦 - 告白气球.lrc"
+  },
+  {
+    "stem": "张宇 -雨一直下",
+    "mp3_duration_sec": 293.29,
+    "status": "逐字成功",
+    "category": "逐字成功",
+    "chosen": "张宇 - 雨一直下《雨一直下》 290s（差 3.29s）",
+    "detail": "末字 245.82s / MP3 293.29s",
+    "written": true,
+    "output_file": "/tmp/qq_e2e_final/张宇 -雨一直下.lrc"
+  },
+  {
+    "stem": "陈楚生 - 有没有人告诉你",
+    "mp3_duration_sec": 325.9,
+    "status": "时长存疑待人工确认",
+    "category": "时长存疑待人工确认",
+    "chosen": "陈楚生 - 有没有人告诉你 (1/7 Concert Live)《七分之一的理想 (1/7 Concert Live)》 325s（差 0.90s）",
+    "detail": "末字 249.24s / MP3 325.90s",
+    "written": true,
+    "output_file": "/tmp/qq_e2e_final/陈楚生 - 有没有人告诉你.lrc"
+  }
+]
