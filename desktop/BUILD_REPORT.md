@@ -74,9 +74,16 @@
 
 ## 发布状态
 
-- 源码已 commit 并 push 到 main（仅 desktop/ 与 .github/，未动安卓侧
-  未提交的图标改动）。
-- Windows workflow：已手动触发，运行结果与 artifact 核验见提交后更新。
+- 源码已 commit 并 push 到 main（首个提交 68aa6b0；仅 desktop/ 与
+  .github/，未动安卓侧未提交的图标改动）。
+- Windows workflow：**已跑通并核验**（2026-12-10）：
+  - push 触发 run 48712679266：success（1m04s）
+  - workflow_dispatch run 48712696292：success（1m19s），含 Windows 上
+    单元+金标准测试、PyInstaller 打包、artifact 上传全部 ✓
+  - artifact `QQLyricsDownloader-windows`（zip 14,353,197 字节）已下载
+    核验：内含 `QQLyricsDownloader.exe` 14,630,893 字节，PE/MZ 头正确。
+  - 下载页：https://github.com/dannycom888/QQLyricsDownloader/actions/runs/48712696292
+  - **未建 GitHub Release**（按指示，桌面版发布另行安排）。
 
 ## 未验边界
 
